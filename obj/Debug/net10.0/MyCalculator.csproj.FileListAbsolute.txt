@@ -1,0 +1,14 @@
+C:\Practice-Intern\C# practice\MyCalculator\bin\Debug\net10.0\MyCalculator.exe
+C:\Practice-Intern\C# practice\MyCalculator\bin\Debug\net10.0\MyCalculator.deps.json
+C:\Practice-Intern\C# practice\MyCalculator\bin\Debug\net10.0\MyCalculator.runtimeconfig.json
+C:\Practice-Intern\C# practice\MyCalculator\bin\Debug\net10.0\MyCalculator.dll
+C:\Practice-Intern\C# practice\MyCalculator\bin\Debug\net10.0\MyCalculator.pdb
+C:\Practice-Intern\C# practice\MyCalculator\obj\Debug\net10.0\MyCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Practice-Intern\C# practice\MyCalculator\obj\Debug\net10.0\MyCalculator.AssemblyInfoInputs.cache
+C:\Practice-Intern\C# practice\MyCalculator\obj\Debug\net10.0\MyCalculator.AssemblyInfo.cs
+C:\Practice-Intern\C# practice\MyCalculator\obj\Debug\net10.0\MyCalculator.csproj.CoreCompileInputs.cache
+C:\Practice-Intern\C# practice\MyCalculator\obj\Debug\net10.0\MyCalculator.dll
+C:\Practice-Intern\C# practice\MyCalculator\obj\Debug\net10.0\refint\MyCalculator.dll
+C:\Practice-Intern\C# practice\MyCalculator\obj\Debug\net10.0\MyCalculator.pdb
+C:\Practice-Intern\C# practice\MyCalculator\obj\Debug\net10.0\MyCalculator.genruntimeconfig.cache
+C:\Practice-Intern\C# practice\MyCalculator\obj\Debug\net10.0\ref\MyCalculator.dll
